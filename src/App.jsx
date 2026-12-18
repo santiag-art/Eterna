@@ -13,7 +13,7 @@ import Icono from './Icono'
 import Petalos from './Petalos'
 import Estreno from './Estreno'
 import Instalar, { AvisoNavegador } from './Instalar'
-import Recordatorios from './Recordatorios'
+import Recordatorios from './Recordatorios.jsx'
 import { escribir, leer, LETRAS } from './guardado'
 
 const PESTANAS = ['Inicio', 'Historia', 'Cartas', 'Juntos', 'Ajustes']

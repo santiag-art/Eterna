@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { APERTURA, CUMPLE, INICIO, NOMBRE } from './datos'
 import { compartir } from './archivos'
-import { crearIcs } from './recordatorios'
+import { crearIcs } from './recordatorios.js'
 
 const CFG = { nombre: NOMBRE, apertura: APERTURA, inicio: INICIO, cumple: CUMPLE, app: 'Eterna' }
 const OPCIONES = [
